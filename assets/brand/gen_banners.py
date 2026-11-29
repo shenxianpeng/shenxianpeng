@@ -93,11 +93,11 @@ def linkedin():
 
 
 def youtube():
-    """YouTube channel art: only the centre 1546x423 shows on every device, so the headline sits there."""
+    """YouTube channel art: only the centre 1546x423 shows on every device, so the headline (about 1,380 px wide at 128 px) sits there."""
     t = THEMES["dark"]
     w, h = 2560, 1440
     body = ('<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">'
-            f'{headline(t, 160)}</div>')
+            f'{headline(t, 128)}</div>')
     return w, h, page(w, h, t, body)
 
 
