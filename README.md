@@ -1,4 +1,4 @@
-# From commit to release.
+# Keep software shipping.
 
 DevOps and release engineer. Open-source tools that keep software shipping, whether a person or an AI agent wrote the code, even after upstream moves on.
 

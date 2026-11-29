@@ -2,12 +2,13 @@
 
 ## 定位文案
 
-所有平台用同一句话开头，改的时候一起改（博客首页、About 页、GitHub 主页 README、X、LinkedIn、公众号）。
+所有平台用同一句话开头，改的时候一起改（博客首页、About 页、GitHub 主页 README、X、LinkedIn、Bluesky、YouTube、公众号）。
+以 GitHub 主页为准：先改这里，再贴到其他平台。头像各平台都用 GitHub 头像同一张。
 
 | 用途 | English | 中文 |
 | --- | --- | --- |
 | 定位句 | DevOps and release engineer. I build open-source tools that keep software shipping, even after upstream moves on. | DevOps 与发布工程师。我做开源工具，帮团队把软件稳稳发出去，上游不管了也一样。 |
-| 短标题（首页大字） | Keep software shipping. | 把软件稳稳发出去。 |
+| 短标题（GitHub README 标题、横幅） | Keep software shipping. | 把软件稳稳发出去。 |
 | 资历 | On the build, test and release side of software since 2009. | 2009 年入行，一直在做构建、测试和发布。 |
 
 头衔写 DevOps and release engineer（简介里空间紧就写 DevOps & release engineer），和日常职位一致。
@@ -23,9 +24,10 @@
 
 | 平台 | 文案 |
 | --- | --- |
-| GitHub bio（160 字符以内） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. cpp-linter · commit-check · keelinfra |
-| X bio（160 字符以内） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. cpp-linter · commit-check · keelinfra |
-| LinkedIn headline | DevOps & release engineer · Open-source tools that keep software shipping, even after upstream moves on · cpp-linter, commit-check, Conventional Branch, keelinfra |
+| GitHub bio（160 字符以内，151） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. @cpp-linter @commit-check @jenkinsci @keelinfra |
+| X / YouTube bio（160 字符以内，154） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. cpp-linter · commit-check · MkDocs NG · @jenkinsci |
+| Bluesky bio（256 字符以内，185） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on.（空行）cpp-linter · commit-check · MkDocs NG · Jenkins plugins（空行）github.com/shenxianpeng |
+| LinkedIn headline（220 字符以内，204） | Senior DevOps & Release Engineer · Open-source tools that keep software shipping, even after upstream moves on · Creator of cpp-linter (1,000+ dependent repos) and commit-check · Jenkins plugin maintainer |
 | 公众号简介 | 2009 年入行，一直在做构建、测试和发布。写怎么把软件稳稳发出去，上游不管了又该怎么办。 |
 
 GitHub 主页和各平台简介里，项目一个一个讲：做什么，给链接。不按 commit、review、build、release
@@ -36,15 +38,19 @@ keelinfra 和 keelapps 面向同一群人（在公司里维护研发工具的团
 
 ## 横幅
 
-"From commit to release." 横幅：一句标题，下面一条带四个点的线，代表 commit → review → build → release
-四个阶段。图上不放阶段名和项目名：X、LinkedIn 在桌面上把图缩到原宽的一半左右，手机上缩到四分之一，
-小字缩完都看不清。项目写在 X 简介和 LinkedIn About 里。GitHub 主页 README 不用图，
+"Keep software shipping." 横幅：一句标题，下面一条线。线的左段是灰色虚线，停在一个空心点上（上游不管了），
+右段是绿色实线，一直走到实心点（版本照样发出去）。图上不放阶段名和项目名：X、LinkedIn 在桌面上把图缩到原宽的一半左右，
+手机上缩到四分之一，小字缩完都看不清。项目写在各平台简介和 LinkedIn About 里。GitHub 主页 README 不用图，
 标题直接用文字，下面是定位句和项目列表。
+
+2026-11 以前用的是 "From commit to release." 加四个点（commit → review → build → release）。
+换掉的原因：它说的是“提交到发布这一整段都归我”，而主页上的项目讲的是上游不管之后接着维护
+（MkDocs NG、Jenkins 2.541.3 安全修复、Agent8、clang-tools 静态包）。
 
 | 平台 | 原图宽 | 桌面显示宽 | 手机显示宽 | 标题在桌面 / 手机上的大小 |
 | --- | --- | --- | --- | --- |
-| X | 1500 | 约 600 | 约 390 | 42 / 27 px |
-| LinkedIn | 1584 | 约 804 | 约 390 | 43 / 21 px |
+| X / Bluesky | 1500 | 约 600 | 约 390 | 45 / 29 px |
+| LinkedIn | 1584 | 约 804 | 约 390 | 51 / 25 px |
 
 配色和字体与博客 shenxianpeng.dev 的 Evergreen 设计系统一致
 （`shenxianpeng/blog` 的 `assets/css/schemes/evergreen.css` 与 `DESIGN.md`）：
@@ -52,20 +58,16 @@ keelinfra 和 keelapps 面向同一群人（在公司里维护研发工具的团
 
 | File | Size | Intended use |
 | --- | --- | --- |
-| `x-1500x500.png` | 1500×500 | X 头图，深色，右对齐。左下角（x < 375、y > 333）留给头像 |
+| `x-1500x500.png` | 1500×500 | X 和 Bluesky 头图，深色，右对齐。左下角（x < 375、y > 333）留给头像 |
 | `linkedin-1584x396.png` | 1584×396 | LinkedIn 背景图，深色，右对齐。左侧（x < 347）留给头像 |
+| `youtube-2560x1440.png` | 2560×1440 | YouTube channel art，标题在所有设备都显示的中间 1546×423 里 |
+| `generic-1920x480.png` / `generic-light-1920x480.png` | 1920×480 | 通用横幅（博客、Slides 等），居中 |
 
-以上两张由 `gen_banners.py` 生成，改文案或项目后重跑即可：
+以上几张由 `gen_banners.py` 生成，改文案后重跑即可：
 
 ```bash
 pip install playwright
 python3 assets/brand/gen_banners.py
 ```
 
-下面几张还是旧版 "ENGINEER. BUILDER. MAINTAINER." 设计，待用同一脚本重出：
-
-| File | Size | Intended use |
-| --- | --- | --- |
-| `generic-1920x480.png` / `generic-light-1920x480.png` | 1920×480 | 通用横幅（博客、Slides 等） |
-| `youtube-2560x1440.png` | 2560×1440 | YouTube channel art |
-| `wechat-card-900.png` | 900 宽 | 微信公众号 "关于我" 名片 |
+`wechat-card-900.png`（微信公众号“关于我”名片）还是旧版 "ENGINEER. BUILDER. MAINTAINER." 设计，没有放进脚本。
