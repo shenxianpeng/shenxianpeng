@@ -37,9 +37,9 @@ Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Kee
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [I No Longer Write AGENTS.md for New Projects](https://shenxianpeng.dev/posts/2026/no-more-agents-md/) - Nov 30, 2026
 - [30,000 Merges a Day on One Side, Back to Hand-Coding on the Other](https://shenxianpeng.dev/posts/2026/ai-era-qualification/) - Nov 22, 2026
-- [A rule in AGENTS.md doesn&#39;t stop AI: one month of commits in 31 popular projects](https://shenxianpeng.dev/posts/2026/rules-as-code-for-ai/) - Nov 14, 2026
-- [MkDocs Alternatives in 2026: Where Existing Sites Can Go](https://shenxianpeng.dev/posts/2026/mkdocs-alternatives/) - Nov 14, 2026<!-- BLOG-POST-LIST:END -->
+- [A rule in AGENTS.md doesn&#39;t stop AI: one month of commits in 31 popular projects](https://shenxianpeng.dev/posts/2026/rules-as-code-for-ai/) - Nov 14, 2026<!-- BLOG-POST-LIST:END -->
 
 More [on the blog][blog]. 中文读者请关注公众号「[沈显鹏][qrcode]」。
 
