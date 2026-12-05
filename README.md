@@ -26,6 +26,8 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 
 [**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. More than 70,000 downloads a month.
 
+[**jenkins-lint**][jenkins-lint]: checks Jenkinsfiles without a Jenkins controller. One small binary checks syntax, Declarative Pipeline structure and security, in CI or as a pre-commit hook. Part of the Jenkins project.
+
 [**explain-error**][explain-error-plugin]: explains failed Jenkins builds with AI. [**Agent8**][agent8] keeps Java 8 build hosts (AIX, Solaris, HP-UX) on a current Jenkins, and [**Extended Security for Jenkins**][jenkins-es] adds later security fixes to 2.541.3, the last LTS that runs on Java 17.
 
 [**clang-tools-static-binaries**][clang-tools]: builds and publishes static clang-format, clang-tidy and other LLVM tools for every LLVM version, so nobody has to build LLVM. Downloaded more than 500,000 times.
@@ -52,6 +54,7 @@ More [on the blog][blog]. 中文读者请关注公众号「[沈显鹏][qrcode]�
 [commit-check]: https://github.com/commit-check/commit-check
 [conventional-branch]: https://conventionalbranch.org
 [cpp-linter]: https://github.com/cpp-linter
+[jenkins-lint]: https://github.com/jenkinsci/jenkins-lint
 [explain-error-plugin]: https://github.com/jenkinsci/explain-error-plugin
 [agent8]: https://github.com/keelinfra/agent8
 [jenkins-es]: https://github.com/keelinfra/jenkins-extended-security
