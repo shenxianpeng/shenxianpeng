@@ -24,7 +24,7 @@
 
 | 平台 | 文案 |
 | --- | --- |
-| GitHub bio（160 字符以内，151） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. @cpp-linter @commit-check @jenkinsci @keelinfra |
+| GitHub bio（160 字符以内，109） | Creator of @cpp-linter @commit-check @conventional-branch. @jenkinsci plugin maintainer. Building @keelinfra. |
 | X / YouTube bio（160 字符以内，154） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. cpp-linter · commit-check · MkDocs NG · @jenkinsci |
 | Bluesky bio（256 字符以内，185） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on.（空行）cpp-linter · commit-check · MkDocs NG · Jenkins plugins（空行）github.com/shenxianpeng |
 | LinkedIn headline（220 字符以内，204） | Senior DevOps & Release Engineer · Open-source tools that keep software shipping, even after upstream moves on · Creator of cpp-linter (1,000+ dependent repos) and commit-check · Jenkins plugin maintainer |
