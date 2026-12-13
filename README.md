@@ -21,7 +21,9 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
   <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a> <b>Qualcomm</b>&nbsp;&nbsp;
   <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a> <b>Bloomberg</b>&nbsp;&nbsp;
   <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a> <b>LLNL</b>&nbsp;&nbsp;
-  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>
+  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>&nbsp;&nbsp;
+  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a> <b>Trail of Bits</b>&nbsp;&nbsp;
+  <a href="https://github.com/libvips/libvips"><img src="https://github.com/libvips.png?size=56" alt="" width="24" align="top"></a> <b>libvips</b>
 </p>
 
 [**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. More than 80,000 downloads a month.
