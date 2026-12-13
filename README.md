@@ -36,7 +36,7 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 
 [**MkDocs NG**][mkdocs]: MkDocs 1.x, maintained, so existing sites and their plugins keep building. 1.x is supported until the end of 2028.
 
-Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Keelhaven][keelhaven] · [release-ledger][release-ledger] · [pre-commit hooks catalog][pre-commit-catalog] · [GitHub Actions catalog][actions-catalog] · merged PRs in [Python][python-prs] and [PyPA][pypa-prs]
+Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Keelhaven][keelhaven] · [release-ledger][release-ledger] · merged PRs in [Python][python-prs] and [PyPA][pypa-prs]
 
 ## Writing
 
@@ -69,5 +69,3 @@ More [on the blog][blog]. 中文读者请关注公众号「[沈显鹏][qrcode]�
 [keelhaven]: https://github.com/shenxianpeng/keelhaven
 [hadolint-pre-commit]: https://github.com/shenxianpeng/hadolint-pre-commit
 [jenkins-zh-cn]: https://github.com/jenkinsci/localization-zh-cn-plugin
-[pre-commit-catalog]: https://shenxianpeng.dev/pre-commit-catalog/
-[actions-catalog]: https://shenxianpeng.dev/github-actions-catalog/
