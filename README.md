@@ -21,7 +21,9 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
   <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a> <b>Qualcomm</b>&nbsp;&nbsp;
   <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a> <b>Bloomberg</b>&nbsp;&nbsp;
   <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a> <b>LLNL</b>&nbsp;&nbsp;
-  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>
+  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>&nbsp;&nbsp;
+  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a> <b>Trail of Bits</b>&nbsp;&nbsp;
+  <a href="https://github.com/libvips/libvips"><img src="https://github.com/libvips.png?size=56" alt="" width="24" align="top"></a> <b>libvips</b>
 </p>
 
 [**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. More than 80,000 downloads a month.
@@ -36,7 +38,7 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 
 [**MkDocs NG**][mkdocs]: MkDocs 1.x, maintained, so existing sites and their plugins keep building. 1.x is supported until the end of 2028.
 
-Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Keelhaven][keelhaven] · [release-ledger][release-ledger] · merged PRs in [Python][python-prs] and [PyPA][pypa-prs]
+Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Keelhaven][keelhaven] · merged PRs in [Python][python-prs] and [PyPA][pypa-prs]
 
 ## Writing
 
@@ -60,7 +62,6 @@ More [on the blog][blog]. 中文读者请关注公众号「[沈显鹏][qrcode]�
 [explain-error-plugin]: https://github.com/jenkinsci/explain-error-plugin
 [agent8]: https://github.com/keelinfra/agent8
 [jenkins-es]: https://github.com/keelinfra/jenkins-extended-security
-[release-ledger]: https://github.com/keelinfra/release-ledger
 [clang-tools]: https://github.com/cpp-linter/clang-tools-static-binaries
 [gitstats]: https://github.com/shenxianpeng/gitstats
 [mkdocs]: https://github.com/mkdocs-ng/mkdocs
