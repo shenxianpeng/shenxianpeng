@@ -36,7 +36,7 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 
 [**hadolint-pre-commit**][hadolint-pre-commit]: ships the official hadolint binary on PyPI, so the pre-commit hook installs itself. More than 200,000 downloads a month.
 
-[**MkDocs NG**][mkdocs]: MkDocs 1.x, maintained, so existing sites and their plugins keep building. 1.x is supported until the end of 2028.
+[**MkDocs NG**][mkdocs]: MkDocs 1.x, maintained for the long term, so existing sites and their plugins keep building.
 
 Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Keelhaven][keelhaven] · merged PRs in [Python][python-prs] and [PyPA][pypa-prs]
 
