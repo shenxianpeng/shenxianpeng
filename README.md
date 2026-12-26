@@ -15,22 +15,24 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 [**cpp-linter**][cpp-linter]: runs clang-format and clang-tidy on every pull request. More than 1,000 repositories depend on it, including projects from:
 
 <p>
-  <a href="https://github.com/aws/s2n-tls"><img src="https://github.com/aws.png?size=56" alt="" width="24" align="top"></a> <b>AWS</b>&nbsp;&nbsp;
-  <a href="https://github.com/apache/orc"><img src="https://github.com/apache.png?size=56" alt="" width="24" align="top"></a> <b>Apache</b>&nbsp;&nbsp;
-  <a href="https://github.com/Samsung/mTower"><img src="https://github.com/Samsung.png?size=56" alt="" width="24" align="top"></a> <b>Samsung</b>&nbsp;&nbsp;
-  <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a> <b>Qualcomm</b>&nbsp;&nbsp;
-  <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a> <b>Bloomberg</b>&nbsp;&nbsp;
-  <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a> <b>LLNL</b>&nbsp;&nbsp;
-  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>&nbsp;&nbsp;
-  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a> <b>Trail of Bits</b>&nbsp;&nbsp;
+  <a href="https://github.com/aws/s2n-tls"><img src="https://github.com/aws.png?size=56" alt="" width="24" align="top"></a> <b>AWS</b>&nbsp;
+  <a href="https://github.com/apache/orc"><img src="https://github.com/apache.png?size=56" alt="" width="24" align="top"></a> <b>Apache</b>&nbsp;
+  <a href="https://github.com/Samsung/mTower"><img src="https://github.com/Samsung.png?size=56" alt="" width="24" align="top"></a> <b>Samsung</b>&nbsp;
+  <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a> <b>Qualcomm</b>&nbsp;
+  <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a> <b>Bloomberg</b>&nbsp;
+  <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a> <b>LLNL</b>&nbsp;
+  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>&nbsp;
+  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a> <b>Trail&nbsp;of&nbsp;Bits</b>&nbsp;
   <a href="https://github.com/libvips/libvips"><img src="https://github.com/libvips.png?size=56" alt="" width="24" align="top"></a> <b>libvips</b>
 </p>
 
-[**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. More than 80,000 downloads a month.
+[**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. Used by more than 200 repositories, with more than 90,000 downloads a month.
 
 [**jenkins-lint**][jenkins-lint]: checks Jenkinsfiles without a Jenkins controller. One small binary checks syntax, Declarative Pipeline structure and security, in CI or as a pre-commit hook. Part of the Jenkins project.
 
-[**explain-error**][explain-error-plugin]: explains failed Jenkins builds with AI, and I help maintain the [Simplified Chinese localization plugin][jenkins-zh-cn]. [**Agent8**][agent8] keeps Java 8 build hosts (AIX, Solaris, HP-UX) on a current Jenkins, and [**Extended Security for Jenkins**][jenkins-es] adds later security fixes to 2.541.3, the last LTS that runs on Java 17.
+[**explain-error**][explain-error-plugin]: explains failed Jenkins builds with AI. I also help maintain the [Simplified Chinese localization plugin][jenkins-zh-cn].
+
+[**Agent8**][agent8] keeps Java 8 build hosts (AIX, Solaris, HP-UX) on a current Jenkins, and [**Extended Security for Jenkins**][jenkins-es] adds later security fixes to 2.541.3, the last LTS that runs on Java 17.
 
 [**clang-tools-static-binaries**][clang-tools]: builds and publishes static clang-format, clang-tidy and other LLVM tools for every LLVM version, so nobody has to build LLVM. Downloaded more than 500,000 times.
 

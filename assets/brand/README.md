@@ -2,12 +2,12 @@
 
 ## 定位文案
 
-所有平台用同一句话开头，改的时候一起改（博客首页、About 页、GitHub 主页 README、X、LinkedIn、Bluesky、YouTube、公众号）。
+所有平台用同一句话开头，改的时候一起改（博客首页、About 页、GitHub 主页 README、X、Bluesky、YouTube、公众号）。
 以 GitHub 主页为准：先改这里，再贴到其他平台。头像各平台都用 GitHub 头像同一张。
 
 | 用途 | English | 中文 |
 | --- | --- | --- |
-| 定位句 | DevOps and release engineer. I build open-source tools that keep software shipping, even after upstream moves on. | DevOps 与发布工程师。我做开源工具，帮团队把软件稳稳发出去，上游不管了也一样。 |
+| 定位句 | DevOps and release engineer. Open-source tools that keep software shipping, whether a person or an AI agent wrote the code, even after upstream moves on. | DevOps 与发布工程师。我做开源工具，帮团队把软件稳稳发出去，代码是人写的还是 AI agent 写的都一样，上游不管了也一样。 |
 | 短标题（GitHub README 标题、横幅） | Keep software shipping. | 把软件稳稳发出去。 |
 | 资历 | On the build, test and release side of software since 2009. | 2009 年入行，一直在做构建、测试和发布。 |
 
@@ -27,7 +27,6 @@
 | GitHub bio（160 字符以内，109） | Creator of @cpp-linter @commit-check @conventional-branch. @jenkinsci plugin maintainer. Building @keelinfra. |
 | X / YouTube bio（160 字符以内，154） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on. cpp-linter · commit-check · MkDocs NG · @jenkinsci |
 | Bluesky bio（256 字符以内，185） | DevOps & release engineer. Open-source tools that keep software shipping, even after upstream moves on.（空行）cpp-linter · commit-check · MkDocs NG · Jenkins plugins（空行）github.com/shenxianpeng |
-| LinkedIn headline（220 字符以内，204） | Senior DevOps & Release Engineer · Open-source tools that keep software shipping, even after upstream moves on · Creator of cpp-linter (1,000+ dependent repos) and commit-check · Jenkins plugin maintainer |
 | 公众号简介 | 2009 年入行，一直在做构建、测试和发布。写怎么把软件稳稳发出去，上游不管了又该怎么办。 |
 
 GitHub 主页和各平台简介里，项目一个一个讲：做什么，给链接。不按 commit、review、build、release
