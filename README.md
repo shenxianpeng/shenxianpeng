@@ -15,15 +15,15 @@ DevOps and release engineer. Open-source tools that keep software shipping, whet
 [**cpp-linter**][cpp-linter]: runs clang-format and clang-tidy on every pull request. More than 1,000 repositories depend on it, including projects from:
 
 <p>
-  <a href="https://github.com/aws/s2n-tls"><img src="https://github.com/aws.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>AWS</b>&nbsp;
-  <a href="https://github.com/apache/orc"><img src="https://github.com/apache.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Apache</b>&nbsp;
-  <a href="https://github.com/Samsung/mTower"><img src="https://github.com/Samsung.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Samsung</b>&nbsp;
-  <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Qualcomm</b>&nbsp;
-  <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Bloomberg</b>&nbsp;
-  <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>LLNL</b>&nbsp;
-  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Nextcloud</b>&nbsp;
-  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>Trail&nbsp;of&nbsp;Bits</b>&nbsp;
-  <a href="https://github.com/libvips/libvips"><img src="https://github.com/libvips.png?size=56" alt="" width="24" align="top"></a>&nbsp;<b>libvips</b>
+  <a href="https://github.com/aws/s2n-tls"><img src="https://github.com/aws.png?size=56" alt="" width="24" align="top"></a> <b>AWS</b>&nbsp;
+  <a href="https://github.com/apache/orc"><img src="https://github.com/apache.png?size=56" alt="" width="24" align="top"></a> <b>Apache</b>&nbsp;
+  <a href="https://github.com/Samsung/mTower"><img src="https://github.com/Samsung.png?size=56" alt="" width="24" align="top"></a> <b>Samsung</b>&nbsp;
+  <a href="https://github.com/qualcomm/eld"><img src="https://github.com/qualcomm.png?size=56" alt="" width="24" align="top"></a> <b>Qualcomm</b>&nbsp;
+  <a href="https://github.com/bloomberg/blazingmq"><img src="https://github.com/bloomberg.png?size=56" alt="" width="24" align="top"></a> <b>Bloomberg</b>&nbsp;
+  <a href="https://github.com/llnl/AMS"><img src="https://github.com/LLNL.png?size=56" alt="" width="24" align="top"></a> <b>LLNL</b>&nbsp;
+  <a href="https://github.com/nextcloud/desktop"><img src="https://github.com/nextcloud.png?size=56" alt="" width="24" align="top"></a> <b>Nextcloud</b>&nbsp;
+  <a href="https://github.com/trailofbits/vast"><img src="https://github.com/trailofbits.png?size=56" alt="" width="24" align="top"></a> <b>Trail&nbsp;of&nbsp;Bits</b>&nbsp;
+  <a href="https://github.com/libvips/libvips"><img src="https://github.com/libvips.png?size=56" alt="" width="24" align="top"></a> <b>libvips</b>
 </p>
 
 [**commit-check**][commit-check]: checks commit messages, branch names and AI attribution, in CI or as a pre-commit hook. Used by more than 200 repositories, with more than 90,000 downloads a month.
