@@ -45,9 +45,9 @@ Also: [Conventional Branch][conventional-branch] · [gitstats][gitstats] · [Kee
 ## Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [2026 Year in Review — Consolidating Energy in the AI Wave and Building Something Genuinely Useful](https://shenxianpeng.dev/misc/2026-summary/) - Dec 31, 2026
 - [cpp-linter 2.0 and cpp-linter-action v3: rewritten in Rust, started by one issue](https://shenxianpeng.dev/posts/2026/cpp-linter-2-0/) - Dec 21, 2026
-- [Jenkins Finally Has Its Own zizmor](https://shenxianpeng.dev/posts/2026/jenkins-lint/) - Dec 2, 2026
-- [I No Longer Write AGENTS.md for New Projects](https://shenxianpeng.dev/posts/2026/no-more-agents-md/) - Nov 30, 2026<!-- BLOG-POST-LIST:END -->
+- [Jenkins Finally Has Its Own zizmor](https://shenxianpeng.dev/posts/2026/jenkins-lint/) - Dec 2, 2026<!-- BLOG-POST-LIST:END -->
 
 More [on the blog][blog]. 中文读者请关注公众号「[沈显鹏][qrcode]」。
 
